@@ -4,7 +4,6 @@ examples/wanvideo
 logs/
 /models/Wan-AI*
 /models/lightning_logs*
-outputs
+outputs/*
 /models/
 Video-Depth-Anything
-DepthCrafter
